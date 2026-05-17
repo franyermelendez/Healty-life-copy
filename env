@@ -1,0 +1,7 @@
+﻿'default': {
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'postgres',
+        'USER': 'postgres.xpzrljaykpanthomlegn',
+        'PASSWORD': 'TVqFID3AdDXi85aF',
+        'HOST': '44.252.246.120',  # IP directa para evitar problemas DNS
+        'PORT': '6543',
